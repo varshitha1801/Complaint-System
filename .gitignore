@@ -1,0 +1,24 @@
+# Compiled Maven build output (includes the 53 MB .jar file)
+target/
+
+# Compiled Java class & archive files
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE & Editor folders (VS Code, IntelliJ, Eclipse)
+.vscode/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+
+# Log files & OS temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Database & environment secrets
+src/main/resources/application.properties
